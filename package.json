@@ -1,0 +1,11 @@
+{
+  "name": "mac-active-app-watcher",
+  "version": "1.0.0",
+  "description": "Watches the currently active macOS app and outputs its bundle ID whenever it changes.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["macos", "active-app", "bundle-id", "watcher"],
+  "license": "MIT"
+}
